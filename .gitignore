@@ -1,0 +1,62 @@
+# =====================================================
+# .gitignore - UAS Kualitas Perangkat Lunak
+# Appium + Java Automation Test untuk Flutter App
+# =====================================================
+
+# ==================== GENERAL ====================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*~
+
+# File dump dari debugging
+ui_dump.xml
+
+# ==================== FLUTTER (tugas_login) ====================
+# Dart/Flutter generated
+tugas_login/.dart_tool/
+tugas_login/.packages
+tugas_login/.pub-cache/
+tugas_login/.pub/
+
+# IDE
+tugas_login/.idea/
+tugas_login/*.iml
+tugas_login/.vscode/
+
+# Flutter build (KECUALI APK debug yang ingin dimasukkan)
+tugas_login/build/.cxx/
+tugas_login/build/native_assets/
+tugas_login/build/reports/
+tugas_login/build/app/intermediates/
+tugas_login/build/app/tmp/
+tugas_login/build/app/generated/
+tugas_login/build/app/.cxx/
+
+# Platform-specific generated files
+tugas_login/android/.gradle/
+tugas_login/android/.kotlin/
+tugas_login/android/local.properties
+tugas_login/android/app/build/
+tugas_login/ios/Pods/
+tugas_login/ios/.symlinks/
+
+# Flutter metadata
+tugas_login/.metadata
+
+# ==================== MAVEN (tugas-appium) ====================
+# Maven build output (KECUALI surefire-reports yang ingin dimasukkan)
+tugas-appium/target/classes/
+tugas-appium/target/test-classes/
+tugas-appium/target/generated-test-sources/
+tugas-appium/target/maven-status/
+
+# IDE
+tugas-appium/.idea/
+tugas-appium/*.iml
+tugas-appium/.vscode/
+tugas-appium/.classpath
+tugas-appium/.project
+tugas-appium/.settings/
